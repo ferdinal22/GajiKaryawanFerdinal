@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.gajikaryawanferdinal">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Gaji Karyawan Ferdinal"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+
+        <!-- Splash jadi layar pembuka -->
+        <activity
+            android:name=".SplashActivityFerdinal"
+            android:screenOrientation="portrait"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Activity lain dikunci portrait -->
+        <activity android:name=".MainActivityFerdinal"
+            android:screenOrientation="portrait"
+            android:exported="false" />
+        <activity android:name=".GajiActivityFerdinal"
+            android:screenOrientation="portrait"
+            android:exported="false" />
+        <activity android:name=".PetunjukActivityFerdinal"
+            android:screenOrientation="portrait"
+            android:exported="false" />
+        <activity android:name=".TentangActivityFerdinal"
+            android:screenOrientation="portrait"
+            android:exported="false" />
+
+    </application>
+
+</manifest>

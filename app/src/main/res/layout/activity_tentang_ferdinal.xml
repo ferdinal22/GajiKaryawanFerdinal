@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:gravity="center_horizontal"
+    tools:context=".TentangActivityFerdinal">
+
+    <TextView
+        android:id="@+id/tv_header_tentang_ferdinal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:text="TENTANG APLIKASI"
+        android:layout_marginBottom="24dp"/>
+
+    <ImageView
+        android:id="@+id/img_logo_ferdinal"
+        android:layout_width="251dp"
+        android:layout_height="198dp"
+        android:layout_marginBottom="32dp"
+        android:contentDescription="Logo Universitas Hang Tuah Pekanbaru"
+        android:src="@drawable/universitas" />
+
+    <TextView
+        android:id="@+id/tv_konten_tentang_ferdinal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:gravity="center_horizontal"
+        android:text="Sallary Counting Versi 1.0\n\nBy: UAS Universitas Hang Tuah Pekanbaru\nEmail: FerdinalAfrian.sy@gmail.com\n\nYAYASAN HANG TUAH PEKANBARU\nUNIVERSITAS HANG TUAH PEKANBARU\nJl. Mustafa Sari Pekanbaru Riau. Telp. 0761 33815"/>
+
+    <Button
+        android:id="@+id/btn_kembali_tentang_ferdinal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kembali"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="32dp"/>
+
+</LinearLayout>

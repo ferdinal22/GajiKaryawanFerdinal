@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/tv_header_petunjuk_ferdinal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"
+        android:text="PETUNJUK PENGGUNAAN"/>
+
+    <TextView
+        android:id="@+id/tv_konten_petunjuk_ferdinal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:text="1. Jalankan Aplikasi\n2. Pilih Icon Gaji Pegawai untuk menjalankan simulasi\n3. Pilih Petunjuk Penggunaan untuk cara penggunaan\n4. Pilih Tentang Aplikasi untuk informasi tentang aplikasi\n5. Pilih Exit untuk keluar aplikasi"/>
+
+    <Button
+        android:id="@+id/btn_kembali_petunjuk_ferdinal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Kembali"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="32dp"/>
+
+</LinearLayout>
